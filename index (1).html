@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#1b2029" />
+    <title>Our Little World</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game" aria-label="Our Little World game canvas"></canvas>
+
+      <section id="hud" class="hud">
+        <div class="pill relationship">
+          <span class="icon">♥</span>
+          <div class="meter"><span id="relationshipFill"></span></div>
+          <strong id="relationshipText">85/100</strong>
+        </div>
+        <div class="pill" id="dateText">Mon 1</div>
+        <div class="pill" id="timeText">7:30 AM</div>
+        <div class="pill" id="weatherText">Sunny</div>
+      </section>
+
+      <section id="dialogue" class="dialogue hidden">
+        <strong id="speaker"></strong>
+        <span id="line"></span>
+      </section>
+
+      <nav class="bottom-bar" aria-label="Game actions">
+        <button data-action="home">Home</button>
+        <button data-action="bag">Bag</button>
+        <button data-action="memories">Memories</button>
+        <button data-action="phone">Phone</button>
+        <button data-action="buddy">Buddy</button>
+        <button data-action="interact" class="primary">Interact</button>
+      </nav>
+
+      <aside id="phone" class="phone hidden" aria-label="Phone menu">
+        <header>
+          <h1>Phone</h1>
+          <button id="closePhone" aria-label="Close phone">×</button>
+        </header>
+        <div class="tabs">
+          <button class="active" data-tab="messages">Messages</button>
+          <button data-tab="photos">Photos</button>
+          <button data-tab="calendar">Calendar</button>
+          <button data-tab="activities">Activities</button>
+          <button data-tab="memories">Memories</button>
+          <button data-tab="settings">Settings</button>
+        </div>
+        <div id="phoneBody" class="phone-body"></div>
+      </aside>
+    </main>
+    <script src="main.js"></script>
+  </body>
+</html>
